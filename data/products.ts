@@ -3,7 +3,8 @@ import type { Product } from "@/lib/types";
 // TODO(owner): confirm prices, pack weights, protein and allergens.
 // Drop real photos in /public/images/products/<handle>-1.webp etc. and add them to `images`.
 const inr = (amount: number) => ({ amount, currencyCode: "INR" as const });
-const pack = { weight: "250g", pieces: "2 breasts", protein: "30g+" };
+// TODO(owner): confirm pack weight, piece count and protein per pack.
+const pack = { weight: "250g", pieces: "Boneless chicken pieces", protein: "30g+" };
 const photo = (file: string, alt: string) => ({ url: `/images/products/${file}.webp`, alt, width: 1024, height: 1024 });
 
 export const products: Product[] = [
@@ -12,11 +13,11 @@ export const products: Product[] = [
     title: "Classic Smoke Tandoori",
     tagline: "Bold, smoky and intensely aromatic.",
     description:
-      "The tandoori you grew up with, minus the tandoor. Freshly ground spices, mustard oil and smoked paprika worked deep into lean chicken breast, so you get that charred, smoky hit straight off the pan.",
+      "The tandoori you grew up with, minus the tandoor. Freshly ground spices, mustard oil and smoked paprika worked deep into tender boneless chicken, so you get that charred, smoky hit straight off the pan.",
     price: inr(249),
     images: [
-      photo("classic-smoke-tandoori-1", "Ready to Feast Classic Smoke Tandoori marinated chicken breast pack"),
-      photo("classic-smoke-tandoori-2", "Classic Smoke Tandoori chicken breast, pan-seared and sliced (serving suggestion)"),
+      photo("classic-smoke-tandoori-1", "Ready to Feast Classic Smoke Tandoori marinated boneless chicken pack"),
+      photo("classic-smoke-tandoori-2", "Classic Smoke Tandoori chicken, pan-seared (serving suggestion)"),
     ],
     tags: ["indian", "smoky", "bestseller"],
     color: "#D9541E",
@@ -36,7 +37,7 @@ export const products: Product[] = [
     description:
       "A steakhouse feel at home. Slow-cooked onions and cracked black pepper give a deep, savoury-sweet crust that turns any weeknight plate into something special.",
     price: inr(249),
-    images: [photo("caramelised-onion-1", "Ready to Feast Caramelised Onion marinated chicken breast pack")],
+    images: [photo("caramelised-onion-1", "Ready to Feast Caramelised Onion marinated boneless chicken pack")],
     tags: ["continental", "umami"],
     color: "#7A4A2A",
     colorText: "#FFFFFF",
@@ -55,7 +56,7 @@ export const products: Product[] = [
     description:
       "Comfort food that still hits your macros. Roasted garlic and herbs, balanced with fresh parsley, for a creamy, buttery bite that kids and gym-goers both love.",
     price: inr(249),
-    images: [photo("butter-garlic-1", "Ready to Feast Butter Garlic marinated chicken breast pack")],
+    images: [photo("butter-garlic-1", "Ready to Feast Butter Garlic marinated boneless chicken pack")],
     tags: ["continental", "mild"],
     color: "#EFE6CF",
     colorText: "#3A2A12",
@@ -74,7 +75,7 @@ export const products: Product[] = [
     description:
       "A Mediterranean classic. Crushed basil, toasted pine nuts, olive oil and sharp parmesan notes, made for salads, bowls and anything summery.",
     price: inr(249),
-    images: [photo("pesto-1", "Ready to Feast Pesto marinated chicken breast pack")],
+    images: [photo("pesto-1", "Ready to Feast Pesto marinated boneless chicken pack")],
     tags: ["continental", "herby"],
     color: "#3E8A3A",
     colorText: "#FFFFFF",
@@ -93,7 +94,7 @@ export const products: Product[] = [
     description:
       "Straight from a Maharashtrian kitchen. Coarse green chillies, roasted garlic and a hint of roasted peanuts — fiery, rustic and seriously addictive.",
     price: inr(249),
-    images: [photo("maharashtrian-thecha-1", "Ready to Feast Maharashtrian Thecha marinated chicken breast pack")],
+    images: [photo("maharashtrian-thecha-1", "Ready to Feast Maharashtrian Thecha marinated boneless chicken pack")],
     tags: ["indian", "spicy", "regional"],
     color: "#8DBF4A",
     colorText: "#1E2A10",
@@ -112,7 +113,7 @@ export const products: Product[] = [
     description:
       "The legendary 65, Andhra-style. Curry leaves, crushed red chillies and mustard seeds bring the tang and the heat — great as a meal or a high-protein starter.",
     price: inr(249),
-    images: [photo("andhra-style-65-1", "Ready to Feast Andhra Style 65 marinated chicken breast pack")],
+    images: [photo("andhra-style-65-1", "Ready to Feast Andhra Style 65 marinated boneless chicken pack")],
     tags: ["indian", "spicy", "regional", "bestseller"],
     color: "#A3162B",
     colorText: "#FFFFFF",
@@ -131,7 +132,7 @@ export const products: Product[] = [
     description:
       "Gentle but full of character. Thick yogurt, cracked black peppercorns and green cardamom make a velvety marinade that keeps every bite soft and juicy.",
     price: inr(249),
-    images: [photo("dahi-n-kaali-mirch-1", "Ready to Feast Dahi n Kaali Mirch marinated chicken breast pack")],
+    images: [photo("dahi-n-kaali-mirch-1", "Ready to Feast Dahi n Kaali Mirch marinated boneless chicken pack")],
     tags: ["indian", "mild"],
     color: "#F4F1EA",
     colorText: "#1E1B18",
@@ -141,26 +142,6 @@ export const products: Product[] = [
     spice: 1,
     pack,
     allergens: "Contains dairy.",
-    available: true,
-  },
-  {
-    // TODO(owner): 8th flavour is a placeholder — the content doc lists only seven.
-    handle: "peri-peri",
-    title: "Peri Peri",
-    tagline: "Hot, garlicky and citrusy.",
-    description:
-      "A fiery African bird's-eye chilli marinade with garlic, lemon and paprika. Bright, punchy heat that loves the grill.",
-    price: inr(249),
-    images: [photo("peri-peri-1", "Ready to Feast Peri Peri marinated chicken breast pack")],
-    tags: ["international", "spicy"],
-    color: "#E23B2E",
-    colorText: "#FFFFFF",
-    colorName: "Chilli red",
-    profile: "Hot, garlicky and citrusy. Bird's-eye chilli, garlic, lemon and paprika.",
-    pairings: ["Spicy rice", "Corn on the cob", "Coleslaw"],
-    spice: 3,
-    pack,
-    allergens: "May contain traces of dairy.",
     available: true,
   },
 ];

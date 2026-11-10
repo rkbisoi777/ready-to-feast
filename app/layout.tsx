@@ -20,7 +20,7 @@ const barlowCondensed = Barlow_Condensed({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Ready to Feast | Marinated High-Protein Chicken, Ready in 15 Minutes",
+    default: "Ready to Feast | Marinated High-Protein Chicken, Ready in Minutes",
     template: "%s | Ready to Feast",
   },
   description: site.description,

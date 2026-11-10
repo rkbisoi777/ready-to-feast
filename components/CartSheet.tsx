@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { site } from "@/data/site";
+import { deliveryRegion, isDeliverable, localities } from "@/data/delivery";
 import { getProductSync } from "@/lib/catalog";
 import { formatPrice } from "@/lib/format";
 import { LIMITS, orderTotal, submitOrder } from "@/lib/order";
@@ -38,8 +39,9 @@ export default function CartSheet({ open, onClose }: { open: boolean; onClose: (
     if (customer.name.trim().length < 2) e.name = "Please enter your name";
     if (!/^[6-9]\d{9}$/.test(phone)) e.phone = "Enter a valid 10-digit mobile number";
     if (customer.address.trim().length < 8) e.address = "Please enter your full address";
-    if (!site.serviceAreas.includes(customer.area)) e.area = "Please choose your area";
-    if (!/^4\d{5}$/.test(customer.pincode.trim())) e.pincode = "Enter a valid 6-digit pincode";
+    if (!localities.includes(customer.area)) e.area = "Please choose your area";
+    if (!/^\d{6}$/.test(customer.pincode.trim())) e.pincode = "Enter a valid 6-digit pincode";
+    else if (!isDeliverable(customer.pincode)) e.pincode = `Sorry, we don't deliver to this pincode yet. We currently deliver from ${deliveryRegion}.`;
     setErrors(e);
     return Object.keys(e).length === 0;
   }
@@ -127,7 +129,7 @@ export default function CartSheet({ open, onClose }: { open: boolean; onClose: (
                 );
               })}
             </ul>
-            <p className="pb-4 text-sm text-muted">We deliver across {site.serviceAreas.join(", ").replace(/, ([^,]*)$/, " & $1")}. Delivery is confirmed on WhatsApp.</p>
+            <p className="pb-4 text-sm text-muted">We deliver from {deliveryRegion}, Mumbai. All orders are prepaid online; we share payment details on WhatsApp.</p>
           </div>
         )}
       </Sheet>
@@ -181,10 +183,10 @@ export default function CartSheet({ open, onClose }: { open: boolean; onClose: (
             <FieldError k="address" />
           </div>
           <div>
-            <label htmlFor="co-area" className="mb-1 block font-medium">Area *</label>
+            <label htmlFor="co-area" className="mb-1 block font-medium">Locality *</label>
             <select {...input("area")} required>
-              <option value="">Select area</option>
-              {site.serviceAreas.map((a) => (
+              <option value="">Select locality</option>
+              {localities.map((a) => (
                 <option key={a}>{a}</option>
               ))}
             </select>
@@ -200,7 +202,8 @@ export default function CartSheet({ open, onClose }: { open: boolean; onClose: (
             <input {...input("notes")} placeholder="Preferred delivery time, etc." />
           </div>
           <p className="text-sm text-muted sm:col-span-2">
-            We currently deliver only in {site.serviceAreas.join(", ")}. By placing an order you agree to our{" "}
+            <strong className="text-ink">Prepaid orders only.</strong> We&rsquo;ll send payment details on WhatsApp, and your order is confirmed once payment is
+            received. No cash on delivery. We deliver from {deliveryRegion}. By placing an order you agree to our{" "}
             <Link href="/terms/" onClick={onClose} className="underline">Terms</Link> and{" "}
             <Link href="/privacy-policy/" onClick={onClose} className="underline">Privacy Policy</Link>.
           </p>
@@ -218,9 +221,8 @@ export default function CartSheet({ open, onClose }: { open: boolean; onClose: (
             <CheckIcon className="size-8" />
           </span>
           <p className="mx-auto mt-5 max-w-md text-lg">
-            {result.emailed
-              ? `We've received your order of ${formatPrice(result.total)}. Tap below to send it on WhatsApp so we can confirm delivery and payment faster.`
-              : `Almost done! Tap below to send your order of ${formatPrice(result.total)} on WhatsApp and we'll confirm delivery and payment.`}
+            {result.emailed ? "We've received your order. " : "Almost done! "}Tap below to send your order of {formatPrice(result.total)} on WhatsApp.
+            We&rsquo;ll reply with the payment details, and your order is confirmed once payment is received.
           </p>
           <a href={result.whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn-whatsapp mt-6">
             <WhatsAppIcon className="size-6" /> Send order on WhatsApp

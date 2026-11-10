@@ -4,7 +4,7 @@ import ProductGrid from "@/components/ProductGrid";
 
 export const metadata: Metadata = {
   title: "Shop All Flavours",
-  description: "Shop marinated, high-protein chicken breasts in eight flavours, delivered across Mumbai, Navi Mumbai and Thane. Ready to cook in 15 minutes.",
+  description: "Shop marinated, high-protein boneless chicken in seven flavours, delivered from Andheri to Parel, Mumbai. Ready to cook in minutes.",
   alternates: { canonical: "/products/" },
 };
 
@@ -16,7 +16,7 @@ export default async function ProductsPage() {
         <div className="container-x">
           <h1 className="animate-fade-up text-5xl text-cream sm:text-7xl">All flavours</h1>
           <p className="mx-auto mt-4 max-w-xl animate-fade-up text-lg text-mustard [animation-delay:150ms]">
-            Fresh, lean chicken breasts, marinated for hours in real spices. Delivered fresh across Mumbai, Navi Mumbai and Thane.
+            Fresh boneless chicken, marinated for hours in real spices. Delivered fresh from Andheri to Parel.
           </p>
         </div>
       </section>

@@ -33,7 +33,7 @@ export type Customer = {
   name: string;
   phone: string;
   address: string;
-  area: string; // one of site.serviceAreas
+  area: string; // one of the localities in data/delivery.ts
   pincode: string;
   notes?: string;
 };

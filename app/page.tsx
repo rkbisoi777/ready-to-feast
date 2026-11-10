@@ -1,6 +1,7 @@
 import { getAllProducts } from "@/lib/catalog";
 import { faqs } from "@/data/content";
 import { site } from "@/data/site";
+import { localities } from "@/data/delivery";
 import Hero from "@/components/Hero";
 import StatBadges from "@/components/StatBadges";
 import Marquee from "@/components/Marquee";
@@ -28,7 +29,7 @@ export default async function HomePage() {
               url: site.url,
               email: site.email,
               sameAs: [site.instagram],
-              areaServed: site.serviceAreas.map((name) => ({ "@type": "City", name })),
+              areaServed: localities.map((name) => ({ "@type": "Place", name: `${name}, Mumbai` })),
             },
             {
               "@type": "FAQPage",
@@ -37,7 +38,7 @@ export default async function HomePage() {
           ],
         }}
       />
-      <Hero />
+      <Hero products={products} />
       <Marquee />
       <StatBadges />
       <section id="flavours" aria-labelledby="flavours-title" className="section">
@@ -46,7 +47,7 @@ export default async function HomePage() {
             id="flavours-title"
             eyebrow="Our flavours"
             title={`${products.length} flavours. Pick your feast.`}
-            intro="Add any flavours to your cart. Delivered fresh across Mumbai, Navi Mumbai and Thane."
+            intro="Add any flavours to your cart. Delivered fresh from Andheri to Parel."
           />
           <ProductGrid products={products} />
         </div>

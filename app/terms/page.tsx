@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { site } from "@/data/site";
 import LegalPage from "@/components/LegalPage";
+import { deliveryRegion, localities } from "@/data/delivery";
 
 export const metadata: Metadata = {
   title: "Terms & Conditions",
@@ -10,7 +11,7 @@ export const metadata: Metadata = {
 
 // TODO(owner): confirm delivery, cancellation and refund rules, and have this reviewed before launch.
 export default function TermsPage() {
-  const areas = site.serviceAreas.join(", ").replace(/, ([^,]*)$/, " and $1");
+  const areas = localities.join(", ").replace(/, ([^,]*)$/, " and $1");
   return (
     <LegalPage
       title="Terms & Conditions"
@@ -20,24 +21,24 @@ export default function TermsPage() {
         {
           title: "Orders",
           body: [
-            "Placing an order on this website is a request to buy. Your order is confirmed only when we confirm it with you on WhatsApp or by phone.",
+            "Placing an order on this website is a request to buy. Your order is confirmed only once we have confirmed it with you on WhatsApp and received your payment.",
             "We may decline or cancel an order, for example if a product is unavailable or the address is outside our delivery area. If you have already paid, we will refund you in full.",
           ],
         },
         {
           title: "Delivery area",
-          body: [`We currently deliver only in ${areas}. We will share the expected delivery date and time when we confirm your order.`],
+          body: [`We currently deliver only from ${deliveryRegion} in Mumbai: ${areas}. Orders for addresses outside this area cannot be accepted. We will share the expected delivery date and time when we confirm your order.`],
         },
         {
           title: "Prices and payment",
           body: [
             "All prices are in Indian Rupees (₹) and include taxes. Any delivery charge will be told to you before we confirm your order.",
-            "Payment is made after confirmation, by UPI or cash on delivery, as agreed with you. We do not take payments on this website.",
+            "All orders must be paid online in advance. After you place your order, we send the payment details on WhatsApp. We do not offer cash on delivery, and we do not take payments on this website.",
           ],
         },
         {
           title: "Cancellations",
-          body: ["You can cancel your order free of charge before it is dispatched. Message us on WhatsApp as early as possible. Because our products are fresh and perishable, orders cannot be cancelled once they are out for delivery."],
+          body: ["You can cancel your order before it is dispatched by messaging us on WhatsApp, and we will refund your payment in full. Because our products are fresh and perishable, orders cannot be cancelled once they are out for delivery. If we cannot deliver your order for any reason, we will refund you in full."],
         },
         {
           title: "Returns and refunds",

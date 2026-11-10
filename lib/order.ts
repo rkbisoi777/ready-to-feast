@@ -22,6 +22,7 @@ export function orderText(order: Order): string {
     ...lines,
     "",
     `*Total:* ${formatPrice(orderTotal(order.items))}`,
+    `*Payment:* Online (prepaid)`,
     "",
     `*Name:* ${c.name}`,
     `*Phone:* ${c.phone}`,

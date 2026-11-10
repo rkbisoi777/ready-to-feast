@@ -26,9 +26,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { handle } = await params;
   const p = await getProductByHandle(handle);
   if (!p) return {};
-  const description = `${p.title} marinated chicken breast — ${p.profile} ${p.pack.protein} protein, ready in 15 minutes.`;
+  const description = `${p.title} marinated boneless chicken — ${p.profile} ${p.pack.protein} protein, ready in minutes.`;
   return {
-    title: `${p.title} Marinated Chicken Breast`,
+    title: `${p.title} Marinated Boneless Chicken`,
     description,
     alternates: { canonical: `/products/${p.handle}/` },
     openGraph: {
@@ -87,7 +87,7 @@ export default async function ProductPage({ params }: Props) {
           </p>
           <h1 className="text-5xl sm:text-6xl">{product.title}</h1>
           <p className="mt-3 font-display text-3xl font-bold">{formatPrice(product.price)}</p>
-          <p className="text-sm uppercase tracking-wide text-muted">Taxes included · Delivery in Mumbai, Navi Mumbai &amp; Thane</p>
+          <p className="text-sm uppercase tracking-wide text-muted">Taxes included · Prepaid · Delivery from Andheri to Parel</p>
 
           <p className="mt-6 text-lg">{product.description}</p>
 
@@ -112,7 +112,7 @@ export default async function ProductPage({ params }: Props) {
           </div>
 
           <ul className="mt-6 flex flex-wrap gap-2 text-sm font-semibold uppercase">
-            {["Halal", "No added preservatives", "Oil free", "Ready in 15 min"].map((b) => (
+            {["Halal", "No added preservatives", "Oil free", "Ready in 5–7 min"].map((b) => (
               <li key={b} className="rounded-md border border-maroon/30 px-2 py-1 text-maroon">{b}</li>
             ))}
           </ul>
