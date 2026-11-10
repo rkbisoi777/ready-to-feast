@@ -29,7 +29,8 @@ Set `NEXT_PUBLIC_WEB3FORMS_KEY` and `NEXT_PUBLIC_SITE_URL` in the host's environ
 | Products: prices, copy, photos | `data/products.ts` |
 | Home page copy: FAQ, reviews, steps, cooking | `data/content.ts` |
 | Delivery localities and pincodes | `data/delivery.ts` |
-| Colours and fonts | `app/globals.css`, `app/layout.tsx` |
+| Colours (sampled from the logo) and fonts | `app/globals.css`, `app/layout.tsx` |
+| Logo files | `public/brand/`, favicon `app/icon.png`, share image `app/opengraph-image.jpg` |
 
 Product photos go in `public/images/products/`. Add them to a product's `images` array, for example `{ url: "/images/products/pesto-1.webp", alt: "Pesto chicken pack", width: 1200, height: 1200 }`.
 Until photos are added, each product shows a styled placeholder pack.

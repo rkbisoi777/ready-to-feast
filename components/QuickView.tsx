@@ -40,7 +40,7 @@ export default function QuickView({ handle, onClose }: { handle: string | null; 
             <div><dt className="inline font-semibold">Best paired with: </dt><dd className="inline">{p.pairings.join(", ")}</dd></div>
             <div><dt className="inline font-semibold">Allergens: </dt><dd className="inline">{p.allergens}</dd></div>
           </dl>
-          <Link href={`/products/${p.handle}/`} onClick={onClose} className="mt-5 inline-flex items-center gap-1 font-display text-lg font-semibold uppercase text-ember hover:underline">
+          <Link href={`/products/${p.handle}/`} onClick={onClose} className="mt-5 inline-flex items-center gap-1 font-display text-lg font-semibold uppercase text-gold-deep hover:underline">
             View full details <ArrowIcon className="size-4" />
           </Link>
         </div>

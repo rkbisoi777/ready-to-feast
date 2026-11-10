@@ -3,10 +3,10 @@ export type LegalSection = { title: string; body: (string | string[])[] };
 export default function LegalPage({ title, updated, intro, sections }: { title: string; updated: string; intro: string; sections: LegalSection[] }) {
   return (
     <>
-      <section className="bg-maroon py-12 text-center sm:py-16">
+      <section className="bg-forest py-12 text-center sm:py-16">
         <div className="container-x">
           <h1 className="text-5xl text-cream sm:text-6xl">{title}</h1>
-          <p className="mt-3 text-mustard">Last updated: {updated}</p>
+          <p className="mt-3 text-gold-light">Last updated: {updated}</p>
         </div>
       </section>
       <article className="container-x max-w-3xl py-12 sm:py-16">

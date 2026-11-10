@@ -23,14 +23,14 @@ export default function Hero({ products }: { products: Product[] }) {
           ))}
         </ul>
       </div>
-      <div className="relative overflow-hidden bg-maroon py-12 text-center sm:py-16">
-        <div aria-hidden className="pointer-events-none absolute inset-0 bg-[radial-gradient(60rem_20rem_at_50%_0%,rgb(242_179_61/0.12),transparent)]" />
+      <div className="relative overflow-hidden bg-forest py-12 text-center sm:py-16">
+        <div aria-hidden className="pointer-events-none absolute inset-0 bg-[radial-gradient(60rem_20rem_at_50%_0%,rgb(224_187_112/0.14),transparent)]" />
         <div className="container-x relative">
           <h1 id="hero-title" className="text-5xl text-cream sm:text-7xl lg:text-8xl">
             <span className="block animate-fade-up [animation-delay:150ms]">House-made flavour.</span>
             <span className="block animate-fade-up [animation-delay:300ms]">Zero prep. Pure protein.</span>
           </h1>
-          <p className="mx-auto mt-5 max-w-2xl animate-fade-up text-lg font-medium text-mustard [animation-delay:450ms] sm:text-xl">
+          <p className="mx-auto mt-5 max-w-2xl animate-fade-up text-lg font-medium text-gold-light [animation-delay:450ms] sm:text-xl">
             Tender, juicy boneless chicken marinated in real spices and ready in minutes. No chopping, no messy marinating, no flavour compromises.
           </p>
           <div className="mt-8 flex animate-fade-up flex-col items-center justify-center gap-3 [animation-delay:600ms] sm:flex-row">
@@ -41,7 +41,7 @@ export default function Hero({ products }: { products: Product[] }) {
               href={`https://wa.me/${site.whatsapp}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn border-2 border-white/70 text-white hover:bg-white hover:text-maroon"
+              className="btn border-2 border-white/70 text-white hover:bg-white hover:text-forest"
             >
               <WhatsAppIcon className="size-5" /> Order on WhatsApp
             </a>

@@ -146,7 +146,7 @@ export default function CartSheet({ open, onClose }: { open: boolean; onClose: (
         eyebrow={eyebrow}
         footer={
           <div className="flex items-center justify-between gap-3">
-            <button type="button" className="font-display text-lg font-semibold uppercase text-maroon underline-offset-4 hover:underline" onClick={() => setStep("cart")}>
+            <button type="button" className="font-display text-lg font-semibold uppercase text-forest underline-offset-4 hover:underline" onClick={() => setStep("cart")}>
               Back
             </button>
             <button type="submit" form="checkout-form" className="btn-primary" disabled={submitting}>

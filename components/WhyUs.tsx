@@ -19,8 +19,8 @@ export default function WhyUs() {
         </div>
         <ul className="grid gap-4">
           {whyUs.map((w, i) => (
-            <li key={w.title} {...reveal(i + 1, 120)} className="flex gap-5 rounded-2xl bg-white p-6 shadow-sm transition-shadow duration-300 hover:shadow-lg hover:shadow-maroon/10">
-              <span className="font-display text-4xl font-extrabold text-ember">0{i + 1}</span>
+            <li key={w.title} {...reveal(i + 1, 120)} className="flex gap-5 rounded-2xl bg-white p-6 shadow-sm transition-shadow duration-300 hover:shadow-lg hover:shadow-forest/10">
+              <span className="font-display text-4xl font-extrabold text-gold-dark">0{i + 1}</span>
               <div>
                 <h3 className="text-2xl">{w.title}</h3>
                 <p className="mt-1 text-muted">{w.body}</p>

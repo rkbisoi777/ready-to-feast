@@ -12,10 +12,10 @@ export default async function ProductsPage() {
   const products = await getAllProducts();
   return (
     <>
-      <section className="bg-maroon py-12 text-center sm:py-16">
+      <section className="bg-forest py-12 text-center sm:py-16">
         <div className="container-x">
           <h1 className="animate-fade-up text-5xl text-cream sm:text-7xl">All flavours</h1>
-          <p className="mx-auto mt-4 max-w-xl animate-fade-up text-lg text-mustard [animation-delay:150ms]">
+          <p className="mx-auto mt-4 max-w-xl animate-fade-up text-lg text-gold-light [animation-delay:150ms]">
             Fresh boneless chicken, marinated for hours in real spices. Delivered fresh from Andheri to Parel.
           </p>
         </div>

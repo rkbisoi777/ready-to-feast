@@ -5,10 +5,10 @@ import { InstagramIcon, MailIcon, WhatsAppIcon } from "./Icons";
 
 export default function Footer() {
   return (
-    <footer id="contact" className="bg-maroon-dark text-white/80">
+    <footer id="contact" className="bg-forest text-white/80">
       <div className="container-x grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
         <div className="lg:col-span-2">
-          <Logo light />
+          <Logo variant="full" className="-ml-3" />
           <p className="mt-4 max-w-sm">Marinated, fresh and ready to cook. High-protein boneless chicken in seven flavours, delivered from Andheri to Parel, Mumbai.</p>
         </div>
         <div>

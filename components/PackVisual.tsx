@@ -44,17 +44,17 @@ export default function PackVisual({
       aria-label={`${product.title} pack`}
       className="relative mx-auto flex aspect-[3/4] h-full max-w-full flex-col overflow-hidden rounded-[10%/7.5%] shadow-md shadow-black/15"
     >
-      <div className="flex h-[38%] items-center justify-center bg-maroon px-2">
+      <div className="flex h-[38%] items-center justify-center bg-forest px-2">
         <span className={`text-center font-display font-extrabold uppercase leading-[0.85] text-white ${t.brand}`}>
           Ready to
           <br />
-          <span className="text-[1.6em] text-mustard">Feast</span>
+          <span className="text-[1.6em] text-gold-light">Feast</span>
         </span>
       </div>
       <div className="relative flex flex-1 flex-col justify-between p-[8%]" style={{ background: product.color, color: product.colorText }}>
         <span className={`font-display font-extrabold uppercase leading-[0.9] ${t.name}`}>{product.title}</span>
         <span
-          className={`self-start grid place-items-center rounded-full border-2 border-white/80 bg-maroon text-center font-display font-bold leading-none text-white ${t.badge}`}
+          className={`self-start grid place-items-center rounded-full border-2 border-white/80 bg-forest text-center font-display font-bold leading-none text-white ${t.badge}`}
         >
           <span>
             {product.pack.protein}

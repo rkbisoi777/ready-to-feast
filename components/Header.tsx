@@ -33,7 +33,7 @@ export default function Header() {
   }, []);
 
   return (
-    <header className={`bg-maroon text-white transition-shadow duration-300 ${scrolled ? "shadow-lg shadow-black/25" : ""}`}>
+    <header className={`bg-forest text-white transition-shadow duration-300 ${scrolled ? "shadow-lg shadow-black/25" : ""}`}>
       <div className="container-x flex h-16 items-center justify-between gap-4 lg:h-20">
         <button
           type="button"
@@ -47,7 +47,7 @@ export default function Header() {
         </button>
 
         <Link href="/" aria-label="Ready to Feast home" className="lg:mr-6">
-          <Logo light />
+          <Logo />
         </Link>
 
         <nav aria-label="Main" className="hidden flex-1 lg:block">
@@ -56,7 +56,7 @@ export default function Header() {
               <li key={n.href}>
                 <Link
                   href={n.href}
-                  className="relative text-white/85 transition-colors after:absolute after:-bottom-1 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-mustard after:transition-transform after:duration-300 hover:text-white hover:after:scale-x-100"
+                  className="relative text-white/85 transition-colors after:absolute after:-bottom-1 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-gold-light after:transition-transform after:duration-300 hover:text-white hover:after:scale-x-100"
                 >
                   {n.label}
                 </Link>
@@ -74,7 +74,7 @@ export default function Header() {
           >
             <BagIcon className="size-7" />
             {count > 0 && (
-              <span key={count} className="absolute -right-0.5 -top-0.5 grid animate-pop min-w-5 place-items-center rounded-full bg-ember px-1 text-xs font-bold leading-5 text-white ring-2 ring-maroon">
+              <span key={count} className="absolute -right-0.5 -top-0.5 grid animate-pop min-w-5 place-items-center rounded-full bg-gold px-1 text-xs font-bold leading-5 text-forest ring-2 ring-forest">
                 {count}
               </span>
             )}
@@ -94,7 +94,7 @@ export default function Header() {
         />
         <nav
           aria-label="Mobile"
-          className={`absolute inset-y-0 left-0 flex w-4/5 max-w-xs flex-col bg-maroon p-6 transition-transform ${
+          className={`absolute inset-y-0 left-0 flex w-4/5 max-w-xs flex-col bg-forest p-6 transition-transform ${
             open ? "translate-x-0" : "-translate-x-full"
           }`}
         >

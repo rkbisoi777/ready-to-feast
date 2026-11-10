@@ -9,7 +9,7 @@ import { reveal } from "@/lib/reveal";
 export default function ProductCard({ product, index = 0 }: { product: Product; index?: number }) {
   return (
     <article className="group flex flex-col" {...reveal(index % 4, 80)}>
-      <div className="relative overflow-hidden rounded-2xl bg-cream-light ring-1 ring-maroon/5 transition-[transform,box-shadow] duration-300 group-hover:-translate-y-1 group-hover:shadow-xl group-hover:shadow-maroon/15">
+      <div className="relative overflow-hidden rounded-2xl bg-cream-light ring-1 ring-forest/5 transition-[transform,box-shadow] duration-300 group-hover:-translate-y-1 group-hover:shadow-xl group-hover:shadow-forest/15">
         <QuickViewButton handle={product.handle} label={`Quick view ${product.title}`} className={`block aspect-square w-full ${product.images.length ? "" : "p-[10%]"}`}>
           <div className="h-full transition-transform duration-500 ease-out group-hover:scale-[1.06]">
             <PackVisual product={product} />
@@ -18,14 +18,14 @@ export default function ProductCard({ product, index = 0 }: { product: Product; 
         <QuickViewButton
           handle={product.handle}
           label={`Add ${product.title} to cart`}
-          className="absolute bottom-3 right-3 grid size-11 place-items-center rounded-full border border-maroon/15 bg-white text-maroon shadow-md transition-all duration-200 hover:scale-110 hover:bg-maroon hover:text-white active:scale-95"
+          className="absolute bottom-3 right-3 grid size-11 place-items-center rounded-full border border-forest/15 bg-white text-forest shadow-md transition-all duration-200 hover:scale-110 hover:bg-forest hover:text-white active:scale-95"
         >
           <BagPlusIcon />
         </QuickViewButton>
       </div>
       <div className="mt-3 text-center">
         <h3 className="text-xl sm:text-2xl">
-          <Link href={`/products/${product.handle}/`} className="hover:text-ember">
+          <Link href={`/products/${product.handle}/`} className="hover:text-gold-deep">
             {product.title}
           </Link>
         </h3>

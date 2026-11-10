@@ -113,7 +113,7 @@ export default async function ProductPage({ params }: Props) {
 
           <ul className="mt-6 flex flex-wrap gap-2 text-sm font-semibold uppercase">
             {["Halal", "No added preservatives", "Oil free", "Ready in 5–7 min"].map((b) => (
-              <li key={b} className="rounded-md border border-maroon/30 px-2 py-1 text-maroon">{b}</li>
+              <li key={b} className="rounded-md border border-forest/30 px-2 py-1 text-forest">{b}</li>
             ))}
           </ul>
 

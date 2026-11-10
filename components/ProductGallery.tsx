@@ -38,7 +38,7 @@ export default function ProductGallery({ product }: { product: Product }) {
               onClick={() => go(i)}
               aria-label={`Show image ${i + 1}`}
               aria-current={active === i}
-              className={`size-2.5 rounded-full ${active === i ? "bg-maroon" : "bg-maroon/25"}`}
+              className={`size-2.5 rounded-full ${active === i ? "bg-forest" : "bg-forest/25"}`}
             />
           ))}
         </div>

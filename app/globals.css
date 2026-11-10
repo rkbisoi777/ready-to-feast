@@ -1,15 +1,17 @@
 @import "tailwindcss";
 
 @theme {
-  --color-maroon: #5a1a1a;
-  --color-maroon-dark: #431212;
-  --color-ember: #e0642a;
-  --color-ember-dark: #c4521d;
-  --color-mustard: #f2b33d;
-  --color-cream: #f4ebdd;
-  --color-cream-light: #faf6ef;
-  --color-ink: #1e1b18;
-  --color-muted: #5f5750;
+  /* Brand palette, sampled from the Ready to Feast logo. */
+  --color-forest: #12291c; /* logo background */
+  --color-forest-dark: #0b1c12;
+  --color-gold: #cfa65a; /* logo gold (mid tone) */
+  --color-gold-dark: #b88f45;
+  --color-gold-light: #f0d795; /* logo gold highlight */
+  --color-gold-deep: #85652a; /* gold for small text on light backgrounds (AA contrast) */
+  --color-cream: #f8f0df; /* logo cream */
+  --color-cream-light: #fcf8ef;
+  --color-ink: #14231a;
+  --color-muted: #59665d;
   --color-whatsapp: #25d366;
 
   --font-display: var(--font-barlow-condensed), "Arial Narrow", sans-serif;
@@ -57,10 +59,10 @@
     @apply bg-white font-sans text-ink antialiased;
   }
   h1, h2, h3, h4 {
-    @apply font-display font-bold uppercase leading-[0.95] tracking-tight text-maroon;
+    @apply font-display font-bold uppercase leading-[0.95] tracking-tight text-forest;
   }
   :focus-visible {
-    outline: 3px solid var(--color-ember);
+    outline: 3px solid var(--color-gold-dark);
     outline-offset: 2px;
   }
   dialog::backdrop {
@@ -120,15 +122,15 @@
   }
 
 @utility btn-primary {
-    @apply btn bg-ember text-white shadow-md shadow-ember/25 hover:bg-ember-dark hover:shadow-lg hover:shadow-ember/30;
+    @apply btn bg-gold text-forest shadow-md shadow-gold/25 hover:bg-gold-dark hover:shadow-lg hover:shadow-gold/30;
   }
 
 @utility btn-light {
-    @apply btn bg-white text-maroon shadow-md shadow-black/15 hover:bg-cream;
+    @apply btn bg-cream text-forest shadow-md shadow-black/15 hover:bg-white;
   }
 
 @utility btn-outline {
-    @apply btn border-2 border-maroon text-maroon hover:bg-maroon hover:text-white;
+    @apply btn border-2 border-forest text-forest hover:bg-forest hover:text-white;
   }
 
 @utility btn-whatsapp {
@@ -140,11 +142,11 @@
   }
 
 @utility eyebrow {
-    @apply font-display text-sm font-semibold uppercase tracking-[0.2em] text-ember;
+    @apply font-display text-sm font-semibold uppercase tracking-[0.2em] text-gold-deep;
   }
 
 @utility input {
-    @apply w-full rounded-xl border border-ink/20 bg-white px-4 py-3 text-base outline-none focus:border-ember focus:ring-2 focus:ring-ember/30;
+    @apply w-full rounded-xl border border-ink/20 bg-white px-4 py-3 text-base outline-none focus:border-gold focus:ring-2 focus:ring-gold/30;
   }
 
 @utility no-scrollbar {
