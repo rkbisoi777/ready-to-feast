@@ -114,7 +114,20 @@ export default function CartSheet({ open, onClose }: { open: boolean; onClose: (
                 if (!p) return null;
                 return (
                   <li key={i.handle} className="flex items-center gap-3 py-4">
-                    <span className="size-10 shrink-0 rounded-lg ring-1 ring-ink/15" style={{ background: p.color }} aria-hidden />
+                    {p.images[0] ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img
+                        src={p.images[0].url}
+                        alt=""
+                        width={48}
+                        height={60}
+                        loading="lazy"
+                        decoding="async"
+                        className="h-15 w-12 shrink-0 rounded-lg object-cover ring-1 ring-ink/10"
+                      />
+                    ) : (
+                      <span className="h-15 w-12 shrink-0 rounded-lg ring-1 ring-ink/15" style={{ background: p.color }} aria-hidden />
+                    )}
                     <div className="min-w-0 flex-1">
                       <p className="font-display text-lg font-semibold uppercase leading-tight">{p.title}</p>
                       <p className="text-sm text-muted">
