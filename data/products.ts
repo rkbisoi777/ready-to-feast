@@ -21,8 +21,8 @@ export const products: Product[] = [
       "The tandoori you grew up with, minus the tandoor. Freshly ground spices, mustard oil and smoked paprika worked deep into tender boneless chicken, so you get that charred, smoky hit straight off the pan.",
     price: inr(249),
     images: [
-      photo("classic-smoke-tandoori-1", "Classic Smoke Tandoori marinated chicken, grilled (serving suggestion)"),
-      photo("classic-smoke-tandoori-2", "Classic Smoke Tandoori chicken on a cast-iron board (serving suggestion)"),
+      photo("classic-smoke-tandoori-1-v2", "Classic Smoke Tandoori marinated chicken, grilled (serving suggestion)"),
+      photo("classic-smoke-tandoori-2-v2", "Classic Smoke Tandoori chicken on a cast-iron board (serving suggestion)"),
       ...packShots,
     ],
     tags: ["indian", "smoky", "bestseller"],
@@ -43,7 +43,7 @@ export const products: Product[] = [
     description:
       "A steakhouse feel at home. Slow-cooked onions and cracked black pepper give a deep, savoury-sweet crust that turns any weeknight plate into something special.",
     price: inr(249),
-    images: [photo("caramelised-onion-1", "Caramelised Onion marinated chicken, grilled (serving suggestion)"), ...packShots],
+    images: [photo("caramelised-onion-1-v2", "Caramelised Onion marinated chicken, grilled (serving suggestion)"), ...packShots],
     tags: ["continental", "umami"],
     color: "#7A4A2A",
     colorText: "#FFFFFF",
@@ -62,7 +62,7 @@ export const products: Product[] = [
     description:
       "Comfort food that still hits your macros. Roasted garlic and herbs, balanced with fresh parsley, for a creamy, buttery bite that kids and gym-goers both love.",
     price: inr(249),
-    images: [photo("butter-garlic-1", "Butter Garlic marinated chicken, grilled (serving suggestion)"), ...packShots],
+    images: [photo("butter-garlic-1-v2", "Butter Garlic marinated chicken, grilled (serving suggestion)"), ...packShots],
     tags: ["continental", "mild"],
     color: "#EFE6CF",
     colorText: "#3A2A12",
@@ -81,7 +81,7 @@ export const products: Product[] = [
     description:
       "A Mediterranean classic. Crushed basil, toasted pine nuts, olive oil and sharp parmesan notes, made for salads, bowls and anything summery.",
     price: inr(249),
-    images: [photo("pesto-1", "Pesto marinated chicken, grilled (serving suggestion)"), ...packShots],
+    images: [photo("pesto-1-v2", "Pesto marinated chicken, grilled (serving suggestion)"), ...packShots],
     tags: ["continental", "herby"],
     color: "#3E8A3A",
     colorText: "#FFFFFF",
@@ -100,7 +100,7 @@ export const products: Product[] = [
     description:
       "Straight from a Maharashtrian kitchen. Coarse green chillies, roasted garlic and a hint of roasted peanuts — fiery, rustic and seriously addictive.",
     price: inr(249),
-    images: [photo("maharashtrian-thecha-1", "Maharashtrian Thecha marinated chicken, grilled (serving suggestion)"), ...packShots],
+    images: [photo("maharashtrian-thecha-1-v2", "Maharashtrian Thecha marinated chicken, grilled (serving suggestion)"), ...packShots],
     tags: ["indian", "spicy", "regional"],
     color: "#8DBF4A",
     colorText: "#1E2A10",
@@ -119,7 +119,7 @@ export const products: Product[] = [
     description:
       "The legendary 65, Andhra-style. Curry leaves, crushed red chillies and mustard seeds bring the tang and the heat — great as a meal or a high-protein starter.",
     price: inr(249),
-    images: [photo("andhra-style-65-1", "Andhra Style 65 marinated chicken, grilled (serving suggestion)"), ...packShots],
+    images: [photo("andhra-style-65-1-v2", "Andhra Style 65 marinated chicken, grilled (serving suggestion)"), ...packShots],
     tags: ["indian", "spicy", "regional", "bestseller"],
     color: "#A3162B",
     colorText: "#FFFFFF",
@@ -138,7 +138,7 @@ export const products: Product[] = [
     description:
       "Gentle but full of character. Thick yogurt, cracked black peppercorns and green cardamom make a velvety marinade that keeps every bite soft and juicy.",
     price: inr(249),
-    images: [photo("dahi-n-kaali-mirch-1", "Dahi n Kaali Mirch marinated chicken, grilled (serving suggestion)"), ...packShots],
+    images: [photo("dahi-n-kaali-mirch-1-v2", "Dahi n Kaali Mirch marinated chicken, grilled (serving suggestion)"), ...packShots],
     tags: ["indian", "mild"],
     color: "#F4F1EA",
     colorText: "#1E1B18",

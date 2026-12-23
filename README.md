@@ -32,7 +32,9 @@ Set `NEXT_PUBLIC_WEB3FORMS_KEY` and `NEXT_PUBLIC_SITE_URL` in the host's environ
 | Colours (sampled from the logo) and fonts | `app/globals.css`, `app/layout.tsx` |
 | Logo files | `public/brand/`, favicon `app/icon.png`, share image `app/opengraph-image.jpg` |
 
-Product photos go in `public/images/products/`. Add them to a product's `images` array, for example `{ url: "/images/products/pesto-1.webp", alt: "Pesto chicken pack", width: 1200, height: 1200 }`.
+Product photos go in `public/images/products/`. Add them to a product's `images` array in `data/products.ts`, for example `photo("pesto-1-v2", "Pesto marinated chicken")`.
+
+When you replace a photo, give the new file a new name (for example `-v3`) and delete the old file. Browsers keep images for 7 days, so a photo saved under an old name keeps showing the old picture to returning visitors.
 Until photos are added, each product shows a styled placeholder pack.
 
 Search for `TODO(owner)` to find every placeholder that still needs real business details.
