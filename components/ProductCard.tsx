@@ -10,7 +10,7 @@ export default function ProductCard({ product, index = 0 }: { product: Product; 
   return (
     <article className="group flex flex-col" {...reveal(index % 4, 80)}>
       <div className="relative overflow-hidden rounded-2xl bg-cream-light ring-1 ring-forest/5 transition-[transform,box-shadow] duration-300 group-hover:-translate-y-1 group-hover:shadow-xl group-hover:shadow-forest/15">
-        <QuickViewButton handle={product.handle} label={`Quick view ${product.title}`} className={`block aspect-square w-full ${product.images.length ? "" : "p-[10%]"}`}>
+        <QuickViewButton handle={product.handle} label={`Quick view ${product.title}`} className={`block aspect-[4/5] w-full ${product.images.length ? "" : "p-[10%]"}`}>
           <div className="h-full transition-transform duration-500 ease-out group-hover:scale-[1.06]">
             <PackVisual product={product} />
           </div>

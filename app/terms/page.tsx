@@ -53,7 +53,7 @@ export default function TermsPage() {
             "Our products are raw marinated chicken and must be handled correctly:",
             [
               "Refrigerate at -2 to 4°C as soon as you receive your order.",
-              "Use within 12 days of manufacture, and within 2 days of opening.",
+              "Keep at -2 to 4°C and use within 7 days, or freeze unopened for up to 30 days. Use by 30 days from manufacture. Do not refreeze after thawing.",
               "Cook thoroughly before eating, following the instructions on the pack.",
             ],
             "We are not responsible for problems caused by incorrect storage or cooking after delivery.",
@@ -73,7 +73,7 @@ export default function TermsPage() {
         },
         {
           title: "Contact us",
-          body: [`Questions about an order? Email ${site.email} or WhatsApp +${site.whatsapp}.`],
+          body: [`Questions about an order? Email ${site.email} or WhatsApp ${site.phoneDisplay}.`],
         },
       ]}
     />

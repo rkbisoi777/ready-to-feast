@@ -1,14 +1,30 @@
 import Link from "next/link";
+import { ArrowIcon } from "./Icons";
 
 export default function CTABanner() {
   return (
-    <section aria-labelledby="cta-title" className="relative overflow-hidden bg-gold py-16 text-center text-forest sm:py-24">
-      <div aria-hidden className="pointer-events-none absolute -left-24 -top-24 size-72 rounded-full bg-gold-light/40" />
-      <div aria-hidden className="pointer-events-none absolute -bottom-32 -right-20 size-96 rounded-full bg-forest/15" />
-      <div className="container-x relative" data-reveal>
-        <h2 id="cta-title" className="text-5xl text-forest sm:text-6xl">Your protein goals, minus the prep.</h2>
-        <p className="mx-auto mt-4 max-w-xl text-lg text-forest/80">Choose your flavours and be ready to feast in minutes.</p>
-        <Link href="/products/" className="btn mt-8 bg-forest text-cream shadow-md shadow-forest/30 hover:bg-forest-dark">Order your feast</Link>
+    <section aria-labelledby="cta-title" className="relative overflow-hidden bg-forest text-cream">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/hero/wok-left-960.webp"
+        srcSet="/images/hero/wok-left-960.webp 960w, /images/hero/wok-left.webp 1672w"
+        sizes="100vw"
+        alt=""
+        width={1672}
+        height={941}
+        loading="lazy"
+        decoding="async"
+        className="absolute inset-0 h-full w-full object-cover object-left"
+      />
+      <div aria-hidden className="absolute inset-0 bg-forest/75 md:bg-transparent md:bg-gradient-to-l md:from-forest md:via-forest/70 md:to-transparent" />
+      <div className="container-x relative flex py-16 sm:py-24 md:justify-end">
+        <div className="mx-auto max-w-lg text-center md:mx-0 md:text-left" data-reveal>
+          <h2 id="cta-title" className="text-5xl text-cream sm:text-6xl">Your protein goals, minus the prep.</h2>
+          <p className="mt-4 text-lg text-cream/85">Choose your flavours and be ready to feast in 15 minutes.</p>
+          <Link href="/products/" className="btn-primary mt-8 px-8 text-lg">
+            Order your feast <ArrowIcon />
+          </Link>
+        </div>
       </div>
     </section>
   );

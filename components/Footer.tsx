@@ -24,7 +24,7 @@ export default function Footer() {
           <ul className="mt-4 space-y-3">
             <li>
               <a href={`https://wa.me/${site.whatsapp}`} className="inline-flex items-center gap-2 hover:text-white" target="_blank" rel="noopener noreferrer">
-                <WhatsAppIcon className="size-5" /> +{site.whatsapp}
+                <WhatsAppIcon className="size-5" /> {site.phoneDisplay}
               </a>
             </li>
             <li>

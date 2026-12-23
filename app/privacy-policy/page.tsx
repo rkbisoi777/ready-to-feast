@@ -56,7 +56,7 @@ export default function PrivacyPage() {
         },
         {
           title: "Your choices",
-          body: [`You can ask us to see, correct or delete your details at any time. Email ${site.email} or message us on WhatsApp at +${site.whatsapp}.`],
+          body: [`You can ask us to see, correct or delete your details at any time. Email ${site.email} or message us on WhatsApp at ${site.phoneDisplay}.`],
         },
         {
           title: "Changes to this policy",
@@ -64,7 +64,7 @@ export default function PrivacyPage() {
         },
         {
           title: "Contact us",
-          body: [`Questions about your privacy? Email ${site.email} or WhatsApp +${site.whatsapp}.`],
+          body: [`Questions about your privacy? Email ${site.email} or WhatsApp ${site.phoneDisplay}.`],
         },
       ]}
     />

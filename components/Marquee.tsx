@@ -1,4 +1,4 @@
-const items = ["30g+ protein", "Ready in 5–7 minutes", "Halal chicken", "No added preservatives", "Real spices", "Oil free", "Prepaid orders only"];
+const items = ["30g+ protein", "Ready in 15 minutes", "Halal chicken", "No added preservatives", "Real spices", "No added oil", "Prepaid orders only"];
 
 /** Pure-CSS scrolling ticker. Content is duplicated so the loop is seamless. */
 export default function Marquee() {

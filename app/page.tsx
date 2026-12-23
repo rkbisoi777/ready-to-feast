@@ -38,7 +38,7 @@ export default async function HomePage() {
           ],
         }}
       />
-      <Hero products={products} />
+      <Hero />
       <Marquee />
       <StatBadges />
       <section id="flavours" aria-labelledby="flavours-title" className="section">

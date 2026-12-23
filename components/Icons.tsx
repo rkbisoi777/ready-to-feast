@@ -54,3 +54,15 @@ export const BagIcon = ({ className = "size-6" }: P) => (
 export const TrashIcon = ({ className = "size-4" }: P) => (
   <svg viewBox="0 0 24 24" className={className} {...base}><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13" /></svg>
 );
+export const TimerIcon = ({ className = "size-8" }: P) => (
+  <svg viewBox="0 0 24 24" className={className} {...base}><circle cx="12" cy="14" r="7" /><path d="M12 14V10.5M10 3h4M12 3v4M18.5 7.5 20 6" /></svg>
+);
+export const DumbbellIcon = ({ className = "size-8" }: P) => (
+  <svg viewBox="0 0 24 24" className={className} {...base}><path d="M7 12h10M4 9v6M7 7v10M17 7v10M20 9v6" /></svg>
+);
+export const NoOilIcon = ({ className = "size-8" }: P) => (
+  <svg viewBox="0 0 24 24" className={className} {...base}><circle cx="12" cy="12" r="9.5" /><path d="M12 6.5s-3.5 4-3.5 6.5a3.5 3.5 0 0 0 7 0c0-2.5-3.5-6.5-3.5-6.5ZM5.5 5.5l13 13" /></svg>
+);
+export const LeafIcon = ({ className = "size-8" }: P) => (
+  <svg viewBox="0 0 24 24" className={className} {...base}><path d="M5 19C5 10 11 5 20 4c0 9-5 15-14 15ZM5 19l7-7" /></svg>
+);

@@ -95,7 +95,7 @@ export default async function ProductPage({ params }: Props) {
             <div><dt className="inline font-semibold">In every pack: </dt><dd className="inline">{product.pack.pieces}, {product.pack.weight}, {product.pack.protein} protein</dd></div>
             <div><dt className="inline font-semibold">Flavour profile: </dt><dd className="inline">{product.profile}</dd></div>
             <div><dt className="inline font-semibold">Allergens: </dt><dd className="inline">{product.allergens}</dd></div>
-            <div><dt className="inline font-semibold">Storage: </dt><dd className="inline">Keep at -2 to 4°C. Use within 2 days of opening.</dd></div>
+            <div><dt className="inline font-semibold">Storage: </dt><dd className="inline">7 days in the fridge at -2 to 4°C, or 30 days frozen (unopened).</dd></div>
           </dl>
 
           <div className="mt-6">
@@ -112,7 +112,7 @@ export default async function ProductPage({ params }: Props) {
           </div>
 
           <ul className="mt-6 flex flex-wrap gap-2 text-sm font-semibold uppercase">
-            {["Halal", "No added preservatives", "Oil free", "Ready in 5–7 min"].map((b) => (
+            {["Halal", "No added preservatives", "No added oil", "Ready in 15 min"].map((b) => (
               <li key={b} className="rounded-md border border-forest/30 px-2 py-1 text-forest">{b}</li>
             ))}
           </ul>

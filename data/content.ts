@@ -1,15 +1,15 @@
 // Copy from the Ready to Feast content doc.
 export const stats = [
   { value: "30g+", label: "Protein per serve" },
-  { value: "5–7 min", label: "On the pan" },
+  { value: "15 min", label: "Ready in" },
   { value: "Zero", label: "Added preservatives" },
-  { value: "Oil", label: "Free" },
+  { value: "Zero", label: "Added oil" },
   { value: "100%", label: "Real spices" },
   { value: "Halal", label: "Chicken" },
 ];
 
 export const whyUs = [
-  { title: "Pan to plate in minutes", body: "5 to 7 minutes on the pan, or straight into the air fryer with no preheating." },
+  { title: "Pan to plate in minutes", body: "Ready in 15 minutes. Pan grill or air fry for 8 to 12 minutes, no marinating needed." },
   { title: "Flavour that goes all the way in", body: "Marinated for hours, so every bite is juicy and never dry." },
   { title: "Chef-curated recipes", body: "Regional and international signature profiles, ready in your kitchen." },
 ];
@@ -17,21 +17,26 @@ export const whyUs = [
 export const steps = [
   { title: "Choose", body: "Pick your favourite flavours and add them to your cart." },
   { title: "We deliver", body: "Express delivery from Andheri to Parel in vacuum-sealed, temperature-controlled packaging." },
-  { title: "Cook and eat", body: "Pan grill for 5 to 7 minutes, or air fry with no preheating. High-protein meals without the work." },
+  { title: "Cook and eat", body: "Pan grill or air fry for 8 to 12 minutes. High-protein meals without the work." },
 ];
 
-// TODO(owner): confirm whether pan time is total or per side, and add air-fryer temperature and time.
+// From the pack back label.
 export const cooking = [
-  { title: "Pan grill", body: "Heat the pan and cook for 5 to 7 minutes until golden and cooked through." },
-  { title: "Air fryer", body: "No preheating required. Place the pieces on a lined tray and cook until golden and cooked through." },
+  { title: "Pan grill", body: "Cook for 8 to 12 minutes until tender on the inside." },
+  { title: "Air fryer", body: "200°C, cook 8 to 12 minutes each side on a lined tray." },
+  { title: "Temperature", body: "Cook until the centre reaches 75°C with no pink." },
 ];
 
+// TODO(owner): the pack says "Defrost at room temperature". The site says thaw in the fridge,
+// which is the food-safety advice. Change it back only if the client insists.
 export const storage = [
-  "Keep refrigerated at -2 to 4°C.",
-  "Use within 12 days of manufacture.",
-  "Use within 2 days of opening.",
-  "Bring to room temperature before cooking — no defrosting needed.",
+  "7 days at -2 to 4°C (fridge).",
+  "Freezer: 30 days (unopened).",
+  "Thaw in the fridge before cooking.",
+  "Do not refreeze after thawing.",
 ];
+
+export const bestWith = ["Rice", "Crisp slaw or cucumber salad", "Roasted potatoes or sweet potatoes", "Flatbreads or wraps (naan, pita, roti or tortillas)"];
 
 // TODO(owner): use real customer reviews only.
 export const reviews = [
@@ -52,15 +57,15 @@ export const reviews = [
 export const faqs = [
   {
     q: "How long does cooking take?",
-    a: "Just a few minutes. Pan grill for 5 to 7 minutes until golden, or put the pieces straight into the air fryer. No preheating required.",
+    a: "About 15 minutes. Pan grill for 8 to 12 minutes until tender inside, or air fry at 200°C for 8 to 12 minutes each side. Cook until the centre reaches 75°C with no pink.",
   },
   { q: "Do I need to marinate anything?", a: "No. Every piece arrives already marinated with real spices. Open the pack and cook." },
-  { q: "Are there preservatives?", a: "No added preservatives. The flavour comes from real spices and ingredients." },
+  { q: "Are there preservatives or added oil?", a: "No added preservatives and no added oil. The flavour comes from real spices and ingredients." },
   {
     q: "How long does it keep?",
-    a: "Use within 12 days of manufacture. Keep at -2 to 4°C and use within 2 days of opening.",
+    a: "7 days in the fridge at -2 to 4°C, or 30 days in the freezer if unopened. Use by 30 days from manufacture.",
   },
-  { q: "Do I need to defrost it?", a: "No. Bring it to room temperature before cooking. There's no defrosting step." },
+  { q: "Do I need to defrost it?", a: "Only if you froze it. Thaw it in the fridge before cooking, and do not refreeze after thawing." },
   { q: "Is it halal?", a: "Yes. Every pack carries the halal mark." },
   { q: "Can I mix flavours?", a: "Yes. Add any combination of flavours to your cart." },
   { q: "Where do you deliver?", a: "We currently deliver from Andheri to Bandra and from Bandra to Parel: Andheri, Vile Parle, Santacruz, Khar, Bandra, Mahim, Dadar, Prabhadevi, Worli, Lower Parel and Parel." },
