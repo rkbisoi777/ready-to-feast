@@ -27,12 +27,11 @@ export const cooking = [
   { title: "Temperature", body: "Cook until the centre reaches 75°C with no pink." },
 ];
 
-// TODO(owner): the pack says "Defrost at room temperature". The site says thaw in the fridge,
-// which is the food-safety advice. Change it back only if the client insists.
+// From the pack back label.
 export const storage = [
   "7 days at -2 to 4°C (fridge).",
   "Freezer: 30 days (unopened).",
-  "Thaw in the fridge before cooking.",
+  "Defrost at room temperature.",
   "Do not refreeze after thawing.",
 ];
 
@@ -65,7 +64,7 @@ export const faqs = [
     q: "How long does it keep?",
     a: "7 days in the fridge at -2 to 4°C, or 30 days in the freezer if unopened. Use by 30 days from manufacture.",
   },
-  { q: "Do I need to defrost it?", a: "Only if you froze it. Thaw it in the fridge before cooking, and do not refreeze after thawing." },
+  { q: "Do I need to defrost it?", a: "Only if you froze it. Defrost at room temperature before cooking, and do not refreeze after thawing." },
   { q: "Is it halal?", a: "Yes. Every pack carries the halal mark." },
   { q: "Can I mix flavours?", a: "Yes. Add any combination of flavours to your cart." },
   { q: "Where do you deliver?", a: "We currently deliver from Andheri to Bandra and from Bandra to Parel: Andheri, Vile Parle, Santacruz, Khar, Bandra, Mahim, Dadar, Prabhadevi, Worli, Lower Parel and Parel." },
