@@ -20,12 +20,7 @@ export const products: Product[] = [
     description:
       "The tandoori you grew up with, minus the tandoor. Freshly ground spices, mustard oil and smoked paprika worked deep into tender boneless chicken, so you get that charred, smoky hit straight off the pan.",
     price: inr(249),
-    images: [
-      photo("classic-smoke-tandoori-raw-v1", "Classic Smoke Tandoori marinated chicken, ready to cook"),
-      photo("classic-smoke-tandoori-1-v2", "Classic Smoke Tandoori marinated chicken, grilled (serving suggestion)"),
-      photo("classic-smoke-tandoori-2-v2", "Classic Smoke Tandoori chicken on a cast-iron board (serving suggestion)"),
-      ...packShots,
-    ],
+    images: [photo("classic-smoke-tandoori-v3", "Classic Smoke Tandoori marinated chicken, ready to cook"), ...packShots],
     tags: ["indian", "smoky", "bestseller"],
     color: "#D9541E",
     colorText: "#FFFFFF",
@@ -44,9 +39,7 @@ export const products: Product[] = [
     description:
       "A steakhouse feel at home. Slow-cooked onions and cracked black pepper give a deep, savoury-sweet crust that turns any weeknight plate into something special.",
     price: inr(249),
-    images: [
-      photo("caramelised-onion-raw-v1", "Caramelised Onion marinated chicken, ready to cook"),
-      photo("caramelised-onion-1-v2", "Caramelised Onion marinated chicken, grilled (serving suggestion)"), ...packShots],
+    images: [photo("caramelised-onion-v3", "Caramelised Onion marinated chicken, ready to cook"), ...packShots],
     tags: ["continental", "umami"],
     color: "#7A4A2A",
     colorText: "#FFFFFF",
@@ -65,9 +58,7 @@ export const products: Product[] = [
     description:
       "Comfort food that still hits your macros. Roasted garlic and herbs, balanced with fresh parsley, for a creamy, buttery bite that kids and gym-goers both love.",
     price: inr(249),
-    images: [
-      photo("butter-garlic-raw-v1", "Butter Garlic marinated chicken, ready to cook"),
-      photo("butter-garlic-1-v2", "Butter Garlic marinated chicken, grilled (serving suggestion)"), ...packShots],
+    images: [photo("butter-garlic-v3", "Butter Garlic marinated chicken, ready to cook"), ...packShots],
     tags: ["continental", "mild"],
     color: "#EFE6CF",
     colorText: "#3A2A12",
@@ -86,9 +77,7 @@ export const products: Product[] = [
     description:
       "A Mediterranean classic. Crushed basil, toasted pine nuts, olive oil and sharp parmesan notes, made for salads, bowls and anything summery.",
     price: inr(249),
-    images: [
-      photo("pesto-raw-v1", "Pesto marinated chicken, ready to cook"),
-      photo("pesto-1-v2", "Pesto marinated chicken, grilled (serving suggestion)"), ...packShots],
+    images: [photo("pesto-v3", "Pesto marinated chicken, ready to cook"), ...packShots],
     tags: ["continental", "herby"],
     color: "#3E8A3A",
     colorText: "#FFFFFF",
@@ -107,9 +96,7 @@ export const products: Product[] = [
     description:
       "Straight from a Maharashtrian kitchen. Coarse green chillies, roasted garlic and a hint of roasted peanuts — fiery, rustic and seriously addictive.",
     price: inr(249),
-    images: [
-      photo("maharashtrian-thecha-raw-v1", "Maharashtrian Thecha marinated chicken, ready to cook"),
-      photo("maharashtrian-thecha-1-v2", "Maharashtrian Thecha marinated chicken, grilled (serving suggestion)"), ...packShots],
+    images: [photo("maharashtrian-thecha-v3", "Maharashtrian Thecha marinated chicken, ready to cook"), ...packShots],
     tags: ["indian", "spicy", "regional"],
     color: "#8DBF4A",
     colorText: "#1E2A10",
@@ -128,9 +115,7 @@ export const products: Product[] = [
     description:
       "The legendary 65, Andhra-style. Curry leaves, crushed red chillies and mustard seeds bring the tang and the heat — great as a meal or a high-protein starter.",
     price: inr(249),
-    images: [
-      photo("andhra-style-65-raw-v1", "Andhra Style 65 marinated chicken, ready to cook"),
-      photo("andhra-style-65-1-v2", "Andhra Style 65 marinated chicken, grilled (serving suggestion)"), ...packShots],
+    images: [photo("andhra-style-65-v3", "Andhra Style 65 marinated chicken, ready to cook"), ...packShots],
     tags: ["indian", "spicy", "regional", "bestseller"],
     color: "#A3162B",
     colorText: "#FFFFFF",
@@ -149,9 +134,7 @@ export const products: Product[] = [
     description:
       "Gentle but full of character. Thick yogurt, cracked black peppercorns and green cardamom make a velvety marinade that keeps every bite soft and juicy.",
     price: inr(249),
-    images: [
-      photo("dahi-n-kaali-mirch-raw-v1", "Dahi n Kaali Mirch marinated chicken, ready to cook"),
-      photo("dahi-n-kaali-mirch-1-v2", "Dahi n Kaali Mirch marinated chicken, grilled (serving suggestion)"), ...packShots],
+    images: [photo("dahi-n-kaali-mirch-v3", "Dahi n Kaali Mirch marinated chicken, ready to cook"), ...packShots],
     tags: ["indian", "mild"],
     color: "#F4F1EA",
     colorText: "#1E1B18",
