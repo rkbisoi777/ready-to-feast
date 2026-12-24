@@ -48,8 +48,10 @@ export async function submitOrder(order: Order, botcheck = false): Promise<{ ema
   if (botcheck) return { emailed: true, whatsappUrl: whatsappLink(text) };
   if (site.web3formsKey) {
     try {
+      // Don't keep the customer waiting on the email copy: give up after 5 seconds.
       const res = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
+        signal: AbortSignal.timeout(5000),
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
           access_key: site.web3formsKey,

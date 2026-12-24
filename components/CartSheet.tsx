@@ -55,6 +55,9 @@ export default function CartSheet({ open, onClose }: { open: boolean; onClose: (
     setSubmitting(false);
     setStep("done");
     clear();
+    // Open WhatsApp with the order message filled in. Same tab, because pop-up blockers
+    // stop new windows opened after a network request. The done screen stays as a fallback.
+    window.location.assign(res.whatsappUrl);
   }
 
   const input = (key: keyof Customer) => ({
@@ -92,7 +95,7 @@ export default function CartSheet({ open, onClose }: { open: boolean; onClose: (
                 <p className="text-sm text-muted">Subtotal</p>
                 <p className="font-display text-2xl font-bold">{formatPrice(total)}</p>
               </div>
-              <button type="button" className="btn-primary" onClick={() => setStep("checkout")}>
+              <button key="go-checkout" type="button" className="btn-primary" onClick={() => setStep("checkout")}>
                 Checkout
               </button>
             </div>
@@ -162,8 +165,8 @@ export default function CartSheet({ open, onClose }: { open: boolean; onClose: (
             <button type="button" className="font-display text-lg font-semibold uppercase text-forest underline-offset-4 hover:underline" onClick={() => setStep("cart")}>
               Back
             </button>
-            <button type="submit" form="checkout-form" className="btn-primary" disabled={submitting}>
-              {submitting ? "Placing…" : `Place order · ${formatPrice(total)}`}
+            <button key="place-order" type="submit" form="checkout-form" className="btn-primary" disabled={submitting}>
+              {submitting ? "Opening WhatsApp…" : `Place order on WhatsApp · ${formatPrice(total)}`}
             </button>
           </div>
         }
@@ -234,8 +237,10 @@ export default function CartSheet({ open, onClose }: { open: boolean; onClose: (
             <CheckIcon className="size-8" />
           </span>
           <p className="mx-auto mt-5 max-w-md text-lg">
-            {result.emailed ? "We've received your order. " : "Almost done! "}Tap below to send your order of {formatPrice(result.total)} on WhatsApp.
+            Opening WhatsApp with your order of {formatPrice(result.total)}. Just press send.
             We&rsquo;ll reply with the payment details, and your order is confirmed once payment is received.
+          </p>
+          <p className="mx-auto mt-3 max-w-md text-sm text-muted">WhatsApp didn&rsquo;t open? Tap the button below.
           </p>
           <a href={result.whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn-whatsapp mt-6">
             <WhatsAppIcon className="size-6" /> Send order on WhatsApp
