@@ -16,8 +16,8 @@ npm run dev
 
 ## Deploy
 
-- **Vercel:** import the repo. No settings are needed because Next.js is detected automatically.
-- **Netlify:** import the repo. `netlify.toml` already sets the build command and the publish folder (`out`).
+- **Vercel** (live host): import the repo. No settings are needed because Next.js is detected automatically.
+- Any other static host also works: build with `npm run build` and publish the `out` folder. Copy the security headers from `vercel.json` to that host.
 
 Set `NEXT_PUBLIC_WEB3FORMS_KEY` and `NEXT_PUBLIC_SITE_URL` in the host's environment variables.
 
@@ -51,7 +51,7 @@ UI components never read data files directly:
 ## Security
 
 - Static site: no server, database, login or payment handling on the site.
-- Security headers (Content-Security-Policy, HSTS, X-Frame-Options, nosniff, Referrer-Policy, Permissions-Policy) are set in `netlify.toml`, and the same headers in `vercel.json`. Keep the two files in sync.
+- Security headers (Content-Security-Policy, HSTS, X-Frame-Options, nosniff, Referrer-Policy, Permissions-Policy) are set in `vercel.json`.
 - Checkout has a hidden honeypot field against spam bots, length limits on every field, and input cleaning before the order email and WhatsApp message are built.
 - The saved cart in the browser is checked on load: unknown products are dropped and quantities are capped at 1–20.
 - The Web3Forms access key is public by design. It can only send emails to your inbox.
