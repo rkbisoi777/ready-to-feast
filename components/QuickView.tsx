@@ -27,7 +27,7 @@ export default function QuickView({ handle, onClose }: { handle: string | null; 
             <div className="min-w-0">
               <p className="font-display text-3xl font-bold">{formatPrice(p.price)}</p>
               <p className="text-sm text-muted">
-                {p.pack.pieces} · {p.pack.weight} · {p.pack.protein} protein
+                {p.pack.weight} · {p.pack.pieces} · {p.pack.protein} protein
               </p>
               <div className="mt-2">
                 <SpiceLevel level={p.spice} />

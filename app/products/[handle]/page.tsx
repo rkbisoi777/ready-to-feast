@@ -26,9 +26,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { handle } = await params;
   const p = await getProductByHandle(handle);
   if (!p) return {};
-  const description = `${p.title} marinated boneless chicken — ${p.profile} ${p.pack.protein} protein, ready in minutes.`;
+  const description = `${p.title} marinated chicken, ${p.pack.weight} pack — ${p.profile} ${p.pack.protein} protein, ready in minutes.`;
   return {
-    title: `${p.title} Marinated Boneless Chicken`,
+    title: `${p.title} Marinated Chicken`,
     description,
     alternates: { canonical: `/products/${p.handle}/` },
     openGraph: {
@@ -46,7 +46,7 @@ export default async function ProductPage({ params }: Props) {
   const product = await getProductByHandle(handle);
   if (!product) notFound();
   const related = await getRelatedProducts(handle);
-  const waText = `Hi! I'd like to order ${product.title} (${formatPrice(product.price)}).`;
+  const waText = `Hi! I'd like to order ${product.title} (${product.pack.weight}, ${formatPrice(product.price)}).`;
 
   return (
     <>
@@ -86,13 +86,13 @@ export default async function ProductPage({ params }: Props) {
             {product.colorName}
           </p>
           <h1 className="text-5xl sm:text-6xl">{product.title}</h1>
-          <p className="mt-3 font-display text-3xl font-bold">{formatPrice(product.price)}</p>
+          <p className="mt-3 font-display text-3xl font-bold">{formatPrice(product.price)} <span className="font-sans text-base font-medium text-muted">/ {product.pack.weight} pack</span></p>
           <p className="text-sm uppercase tracking-wide text-muted">Taxes included · Prepaid · Delivery from Andheri to Parel</p>
 
           <p className="mt-6 text-lg">{product.description}</p>
 
           <dl className="mt-6 space-y-2">
-            <div><dt className="inline font-semibold">In every pack: </dt><dd className="inline">{product.pack.pieces}, {product.pack.weight}, {product.pack.protein} protein</dd></div>
+            <div><dt className="inline font-semibold">In every pack: </dt><dd className="inline">{product.pack.weight} {product.pack.pieces.toLowerCase()}, {product.pack.protein} protein</dd></div>
             <div><dt className="inline font-semibold">Flavour profile: </dt><dd className="inline">{product.profile}</dd></div>
             <div><dt className="inline font-semibold">Allergens: </dt><dd className="inline">{product.allergens}</dd></div>
             <div><dt className="inline font-semibold">Storage: </dt><dd className="inline">7 days in the fridge at -2 to 4°C, or 30 days frozen (unopened).</dd></div>

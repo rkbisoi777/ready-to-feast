@@ -15,7 +15,10 @@ export function orderTotal(items: LineItem[]): number {
 export function orderText(order: Order): string {
   const raw = order.customer;
   const c = Object.fromEntries(Object.entries(raw).map(([k, v]) => [k, clean(v, LIMITS[k as keyof Customer] ?? 200)])) as Customer;
-  const lines = order.items.map((i) => `• ${getProductSync(i.handle)?.title ?? i.handle} × ${i.quantity}`);
+  const lines = order.items.map((i) => {
+    const p = getProductSync(i.handle);
+    return `• ${p?.title ?? i.handle}${p ? ` (${p.pack.weight})` : ""} × ${i.quantity}`;
+  });
   return [
     `*New order – ${site.name}*`,
     "",

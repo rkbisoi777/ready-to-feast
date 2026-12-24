@@ -30,7 +30,9 @@ export default function ProductCard({ product, index = 0 }: { product: Product; 
           </Link>
         </h3>
         <p className="mt-1 hidden text-sm text-muted sm:block">{product.tagline}</p>
-        <p className="mt-1 font-display text-lg font-semibold text-ink">{formatPrice(product.price)}</p>
+        <p className="mt-1 font-display text-lg font-semibold text-ink">
+          {formatPrice(product.price)} <span className="font-sans text-sm font-medium text-muted">/ {product.pack.weight}</span>
+        </p>
       </div>
       <span className="mx-auto mt-2 h-1 w-10 rounded-full transition-all duration-300 group-hover:w-16" style={{ background: product.colorText === "#FFFFFF" ? product.color : product.colorText }} aria-hidden />
     </article>

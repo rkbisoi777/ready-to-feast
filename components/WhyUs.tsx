@@ -11,7 +11,7 @@ export default function WhyUs() {
           <h2 id="why-us-title" className="text-4xl sm:text-6xl">Cooking healthy shouldn&rsquo;t be a chore.</h2>
           <p className="mt-5 text-lg text-muted">
             Tired of bland, boring chicken? Sick of spending 45 minutes prepping, marinating and cleaning up just to hit your protein goals? We did the
-            hard part. We marinate fresh, boneless chicken the proper way and deliver them to your door. You just pan-sear, air-fry or grill.
+            hard part. We marinate fresh chicken the proper way and deliver them to your door. You just pan-sear, air-fry or grill.
           </p>
           <Link href="/products/" className="btn-primary mt-8">
             Pick your flavours

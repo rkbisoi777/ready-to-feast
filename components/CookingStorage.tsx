@@ -12,13 +12,13 @@ export default function CookingStorage({ compact = false }: { compact?: boolean 
           </div>
         )}
         {!compact && (
-          <figure className="mx-auto mb-10 max-w-3xl overflow-hidden rounded-2xl bg-white shadow-xl shadow-black/30" {...reveal()}>
+          <figure className="mx-auto mb-10 max-w-xs overflow-hidden sm:max-w-sm rounded-2xl bg-white shadow-xl shadow-black/30" {...reveal()}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/products/pack-front-back.webp"
-              alt="Ready to Feast marinated chicken pack: front with the RTF logo, back with cooking, storage and serving instructions"
-              width={1536}
-              height={1024}
+              src="/images/products/pack-back.webp"
+              alt="Ready to Feast pack back with cooking, storage and serving instructions"
+              width={720}
+              height={900}
               loading="lazy"
               decoding="async"
               className="h-auto w-full"

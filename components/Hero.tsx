@@ -69,7 +69,7 @@ export default function Hero() {
             </h1>
             <span aria-hidden className="mx-auto mt-4 block h-1 w-28 animate-fade-up rounded-full bg-gradient-to-r from-gold to-gold-light [animation-delay:200ms] md:mx-0" />
             <p className="mx-auto mt-4 max-w-xs animate-fade-up text-base text-cream/90 sm:max-w-lg sm:text-lg [animation-delay:280ms] md:mx-0 md:mt-5">
-              Tender boneless chicken, marinated in real spices. Open the pack, cook, and feast.
+              Tender chicken, marinated in real spices. Open the pack, cook, and feast.
             </p>
 
             <Badges className="mt-7 hidden max-w-lg animate-fade-up [animation-delay:380ms] md:grid md:divide-x md:divide-cream/20" />
