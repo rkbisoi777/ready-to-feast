@@ -4,7 +4,7 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://readytofeast.in",
   description:
     "Fresh, boneless chicken pieces marinated in real spices. High protein, zero added preservatives, ready to cook in minutes. Delivered from Andheri to Parel, Mumbai.",
-  whatsapp: "917039330175", // customer care number on the pack; country code + number, digits only
+  whatsapp: "917039330175", // WhatsApp Business number (confirmed by owner); country code + number, digits only
   phoneDisplay: "+91 70393 30175",
   email: "orders@readytofeast.in",
   instagram: "https://www.instagram.com/readytofeast.official/",
